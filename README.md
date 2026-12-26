@@ -30,3 +30,4 @@ OpenID Connect without storing a client secret.
 
 Terraform initializes, validates, plans
 and applies Azure infrastructure.
+pull request lifecycle practice
